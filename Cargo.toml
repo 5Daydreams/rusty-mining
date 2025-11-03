@@ -1,0 +1,32 @@
+[package]
+name = "dom"
+version = "0.0.0"
+authors = ["The wasm-bindgen Developers"]
+edition = "2021"
+publish = false
+resolver = "2"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+fastrand = "2.0"
+
+humantime = "2"
+wasm-bindgen = "0.2"
+web-sys = { version = "0.3", features = [
+    'Document',
+    'Element',
+    'HtmlElement',
+    'Node',
+    'MouseEvent',
+    'Window',
+    'HtmlCanvasElement',
+    'CanvasRenderingContext2d',
+    'CssStyleDeclaration',
+    'Performance',
+    'PerformanceTiming',
+] }
+
+# Add Yew if this is a Yew project:
+yew = { version = "0.21", features = ["csr"] }
